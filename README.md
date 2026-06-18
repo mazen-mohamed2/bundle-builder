@@ -1,5 +1,10 @@
 # Bundle Builder
 
+## Live Demo
+
+https://bundle-builder-chi.vercel.app/
+
+
 Multi-step security system configurator built with React.
 
 ## Run locally
